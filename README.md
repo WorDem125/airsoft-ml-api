@@ -215,11 +215,15 @@ curl http://82.26.152.45:8000/api/v1/health
 
 ### Python
 
+```bash
+pip install httpx
+```
+
 ```python
 import httpx
 
 client = httpx.Client(base_url="http://82.26.152.45:8000")
-headers = {"X-API-Key": "ВАШ_КЛЮЧ"}
+headers = {"X-API-Key": "ВАШ_КЛЮЧ"}  # вставить свой ключ
 
 response = client.post(
     "/api/v1/predict",
