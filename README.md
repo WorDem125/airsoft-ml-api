@@ -277,14 +277,19 @@ curl -X POST http://82.26.152.45:8000/api/v1/predict/upload \
 git clone https://github.com/ВАШ_ПРОФИЛЬ/airsoft-ml-api.git
 cd airsoft-ml-api
 
-# Создать виртуальное окружение и установить зависимости
-bash setup_venv.sh
+# Создать виртуальное окружение
+python3 -m venv .venv
 source .venv/bin/activate
+
+# Установить зависимости для запуска API
+pip install -r requirements.txt
 
 # Создать файл с настройками
 cp .env.example .env
 # Открыть .env и вставить API ключ
 ```
+
+> Для повторного обучения моделей используйте `bash setup_venv.sh` — он установит полный набор зависимостей включая torch с поддержкой MPS (Mac M1/M2).
 
 ### Генерация API ключа
 
