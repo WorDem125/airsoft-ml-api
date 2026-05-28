@@ -278,7 +278,7 @@ curl -X POST http://82.26.152.45:8000/api/v1/predict/upload \
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/ВАШ_ПРОФИЛЬ/airsoft-ml-api.git
+git clone https://github.com/WorDem125/airsoft-ml-api.git
 cd airsoft-ml-api
 
 # Создать виртуальное окружение
